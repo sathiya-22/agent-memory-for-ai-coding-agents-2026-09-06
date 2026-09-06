@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+
+# GitAgentMemory specific
+# This .gitignore is for the *project* repository, not the agent's memory repository.
+# The agent's memory repository will have its own .gitignore.
+# We explicitly ignore the default memory directory here so it doesn't pollute the project's repo.
+_agent_memory/
+_another_agent_memory/
