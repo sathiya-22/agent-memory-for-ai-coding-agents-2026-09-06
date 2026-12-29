@@ -1,0 +1,1 @@
+- 2026-12-29: Added comprehensive pytest test suite covering GitAgentMemory initialization, memory storage, retrieval, listing, and commit history tracking.
